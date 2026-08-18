@@ -1,4 +1,4 @@
-# crudapplication
+# UkagakaPlugin_DBdiary
 
 OCR
 =========
