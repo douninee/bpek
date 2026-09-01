@@ -1,4 +1,4 @@
-# UkagakaPlugin_DBdiary
+# AstrBotCanary
 
 OCR
 =========
